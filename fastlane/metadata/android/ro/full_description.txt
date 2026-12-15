@@ -1,0 +1,7 @@
+<b>Scapă de teama incompatibilității aplicațiilor pe dispozitive Android fără Google.</b>
+
+Serviciile Google Play sunt componente esențiale pe majoritatea dispozitivelor Android. Îți permit să-ți accesezi contul Google fără probleme și oferă funcții specifice Google aplicațiilor care depind de ele.
+Totuși, când instalezi ROM-uri personalizate fără Serviciile Google Play sau alegi alternative precum microG, anumite aplicații pot întâmpina probleme — fie nu funcționează deloc, fie au funcții limitate.
+
+Plexus oferă informații detaliate despre compatibilitatea aplicațiilor, indiferent dacă folosești ROM-uri fără Serviciile Google Play (precum <i>LineageOS</i>) sau ROM-uri cu microG (precum <i>CalyxOS</i>). Te ajută să identifici ce aplicații funcționează, care nu funcționează și care au funcții limitate.
+Toate informațiile sunt colectate de la comunitate, pentru comunitate.
